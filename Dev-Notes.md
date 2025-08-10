@@ -5,9 +5,10 @@ Merging workflow:
 * push and let github run all the actions successfully, let readthedocs compile successfully
 * check locally documentation builds without errors
     - install texlive-latex-extra, dvipng
-    - setup venv
+    - setup venv, install flit
     - checkout wavepacket branch, go there
     - $venv/bin/pip install -r docs/requirements.txt
+    - $venv/bin/flit install --deps=production      # needed for executing the Jupyter notebooks
     - $venv/bin/python3 -m sphinx -T -b html -D language=en doc built_doc
 * merge
 * update issue, close
