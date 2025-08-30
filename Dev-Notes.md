@@ -2,7 +2,7 @@ Just various internal notes about developments. More of a scratch pad.
 
 Merging workflow:
 * update changelog
-* push and let github run all the actions successfully, let readthedocs compile successfully
+* push and let github run all the actions successfully
 * check locally documentation builds without errors
     - install texlive-latex-extra, dvipng
     - setup venv, install flit
@@ -11,4 +11,5 @@ Merging workflow:
     - $venv/bin/flit install --deps=production      # needed for executing the Jupyter notebooks
     - $venv/bin/python3 -m sphinx -T -b html -D language=en doc built_doc
 * merge
+* check: readthedocs compiles successfully
 * update issue, close
