@@ -13,3 +13,12 @@ Merging workflow:
 * merge
 * check: readthedocs compiles successfully
 * update issue, close
+
+
+Release workflow as long as not automated:
+* tag the release
+* build the packages: "${venv}/bin/flit build" builds under ./dist
+* upload packages: "${venv}/bin/twine upload dist/* -> queries API key
+* announce:
+    - wavepacket-user@lists.sourceforge.net
+    - MOLECULAR-DYNAMICS-NEWS@JISCMAIL.AC.UK
