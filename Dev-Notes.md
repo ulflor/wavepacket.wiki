@@ -19,6 +19,7 @@ Release workflow as long as not automated:
 * tag the release
 * build the packages: "${venv}/bin/flit build" builds under ./dist
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
+* does it make sense to create a github release?
 * announce:
     - wavepacket-user@lists.sourceforge.net
     - MOLECULAR-DYNAMICS-NEWS@JISCMAIL.AC.UK
