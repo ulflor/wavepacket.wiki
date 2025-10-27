@@ -11,7 +11,7 @@ Merging workflow:
     - $venv/bin/flit install --deps=production      # needed for executing the Jupyter notebooks
     - $venv/bin/python3 -m sphinx -T -b html -D language=en doc built_doc
 * merge
-* check: readthedocs compiles successfully
+* check: readthedocs compiles successfully and looks ok
 * update issue, close
 
 
