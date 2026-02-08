@@ -10,6 +10,10 @@ Merging workflow:
     - $venv/bin/pip install -r docs/requirements.txt
     - $venv/bin/flit install --deps=production      # needed for executing the Jupyter notebooks
     - $venv/bin/python3 -m sphinx -T -b html -D language=en doc built_doc
+* Check everything builds:
+  - install supported Python versions with uv, or does tox do this automatically?
+  - set up evironment with tox
+  - run "$venv/bin/tox" inside wavepacket directory
 * merge
 * check: readthedocs compiles successfully and looks ok
 * update issue, close
