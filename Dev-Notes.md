@@ -20,6 +20,8 @@ Merging workflow:
 
 
 Release workflow as long as not automated:
+* check version numbers are OK: Changelog, Source, Documentation
+* go through the documentation and remove outdated information
 * tag the release
 * build the packages: "${venv}/bin/flit build" builds under ./dist
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
@@ -27,3 +29,4 @@ Release workflow as long as not automated:
 * announce:
     - wavepacket-user@lists.sourceforge.net
     - MOLECULAR-DYNAMICS-NEWS@JISCMAIL.AC.UK
+* Update version numbers: Changelog, Source, Documentation
