@@ -1,6 +1,8 @@
 Just various internal notes about developments. More of a scratch pad.
 
 Merging workflow:
+* reconsider if best practices are followed
+    * all user input is copied
 * update changelog
 * push and let github run all the actions successfully
 * check locally documentation builds without errors
