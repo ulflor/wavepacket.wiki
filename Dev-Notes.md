@@ -1,6 +1,6 @@
 Just various internal notes about developments. More of a scratch pad.
 
-Merging workflow:
+## Merging workflow
 * reconsider if best practices are followed
     * all user input is copied
 * update changelog
@@ -20,10 +20,15 @@ Merging workflow:
 * check: readthedocs compiles successfully and looks ok
 * update issue, close
 
-
-Release workflow as long as not automated:
+## Release workflow
 * check version numbers are OK: Changelog, Source, Documentation
 * go through the documentation and remove outdated information
+* Check test coverage
+    - install wavepacket to new venv
+    - pip install pytest coverage
+    - $venv/bin/coverage run -m pytest test
+    - $venv/bin/coverage report
+    - result should be empty or inspected
 * tag the release
 * build the packages: "${venv}/bin/flit build" builds under ./dist
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
