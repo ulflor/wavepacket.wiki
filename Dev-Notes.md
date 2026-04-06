@@ -34,6 +34,6 @@ Just various internal notes about developments. More of a scratch pad.
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
 * does it make sense to create a github release?
 * announce:
-    - wavepacket-user@lists.sourceforge.net
+    - wavepacket@python.org
     - MOLECULAR-DYNAMICS-NEWS@JISCMAIL.AC.UK
 * Update version numbers: Changelog, Source, Documentation
