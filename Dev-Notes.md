@@ -1,10 +1,15 @@
 Just various internal notes about developments. More of a scratch pad.
 
+## Misc
+
+You may want to enable some black plugin for the IDE, that saves time later
+
 ## Merging workflow
 * reconsider if best practices are followed
     * all user input is copied
 * update changelog
 * push and let github run all the actions successfully
+* Run black and isort
 * check locally documentation builds without errors
     - install texlive-latex-extra, dvipng
     - setup venv, install flit
