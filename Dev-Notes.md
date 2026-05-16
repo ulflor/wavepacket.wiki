@@ -9,6 +9,10 @@ You may want to enable some black plugin for the IDE, that saves time later
     * all user input is copied
 * update changelog
 * push and let github run all the actions successfully
+  Alternatively and in additon, check building locally
+  - install supported Python versions with uv
+  - set up evironment with tox
+  - run "$venv/bin/tox" inside wavepacket directory
 * Run black and isort
 * check locally documentation builds without errors
     - install texlive-latex-extra, dvipng
@@ -17,10 +21,6 @@ You may want to enable some black plugin for the IDE, that saves time later
     - $venv/bin/pip install -r docs/requirements.txt
     - $venv/bin/flit install --deps=production      # needed for executing the Jupyter notebooks
     - $venv/bin/python3 -m sphinx -T -b html -D language=en doc built_doc
-* Check everything builds:
-  - install supported Python versions with uv, or does tox do this automatically?
-  - set up evironment with tox
-  - run "$venv/bin/tox" inside wavepacket directory
 * merge
 * check: readthedocs compiles successfully and looks ok
 * update issue, close
