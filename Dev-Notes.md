@@ -28,12 +28,7 @@ You may want to enable some black plugin for the IDE, that saves time later
 ## Release workflow
 * check version numbers are OK: Changelog, Source, Documentation
 * go through the documentation and remove outdated information
-* Check test coverage
-    - install wavepacket to new venv
-    - pip install pytest coverage
-    - $venv/bin/coverage run -m pytest test
-    - $venv/bin/coverage report
-    - result should be empty or inspected
+* check code coverage if below 100%
 * tag the release
 * build the packages: "${venv}/bin/flit build" builds under ./dist
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
