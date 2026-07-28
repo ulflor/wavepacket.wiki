@@ -7,6 +7,7 @@ You may want to enable some black plugin for the IDE, that saves time later
 ## Merging workflow
 * reconsider if best practices are followed
     * all user input is copied
+    * immutable public properties are marked with typing.Final
 * update changelog
 * push and let github run all the actions successfully
   Alternatively and in additon, check building locally
