@@ -30,6 +30,7 @@ You may want to enable some black plugin for the IDE, that saves time later
 * check version numbers are OK: Changelog, Source, Documentation
 * go through the documentation and remove outdated information
 * check code coverage if below 100%
+* Run a type checker (preferably mypy or pyright) and solve problems that are not obviously numpy-dtype-related.
 * tag the release
 * build the packages: "${venv}/bin/flit build" builds under ./dist
 * upload packages: "${venv}/bin/twine upload dist/* -> queries API key
