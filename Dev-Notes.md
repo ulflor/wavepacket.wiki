@@ -8,6 +8,7 @@ You may want to enable some black plugin for the IDE, that saves time later
 * reconsider if best practices are followed
     * all user input is copied
     * immutable public properties are marked with typing.Final
+    * If a degree of freedom or a channel is referenced, it can be referenced by index or name.
 * update changelog
 * push and let github run all the actions successfully
   Alternatively and in additon, check building locally
